@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #FFFBF2;
+  color: #333;
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #F4D03F;
+  position: sticky;
+  top: 0;
+}
+
+nav h1 {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #8a6d00;
+}
+
+/* HERO (gana 스타일 핵심🔥) */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+
+.portfolio-label {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: #8a7a2f;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-name {
+  font-size: 56px;
+  margin: 0 0 24px;
+  color: #222;
+}
+
+.hero-intro h2 {
+  font-size: 28px;
+  margin: 0 0 10px;
+}
+
+.hero-intro p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.hero-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.info-block h3 {
+  font-size: 16px;
+  margin: 0 0 6px;
+  color: #222;
+}
+
+.info-block p {
+  margin: 0;
+  font-size: 15px;
+  color: #555;
+}
+
+/* SECTION */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  border-left: 5px solid #F4D03F;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* SKILLS */
+.skills span {
+  background: #F9E79F;
+  padding: 8px 12px;
+  margin: 5px;
+  display: inline-block;
+  border-radius: 6px;
+}
+
+/* CONTACT */
+#contact {
+  text-align: center;
+}
+
+/* SCROLL EFFECT */
+.fade-section {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 반응형 (모바일) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 20px;
+  }
+
+  .hero {
+    align-items: flex-start;
+    padding: 60px 20px;
+  }
+
+  .hero-name {
+    font-size: 40px;
+  }
+
+  .hero-intro p {
+    font-size: 18px;
+  }
+}
